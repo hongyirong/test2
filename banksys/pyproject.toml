@@ -3,7 +3,7 @@ name = "banksys"
 description = "银行数据分析系统"
 version = "0.1.0"
 authors = [
-    { name = "hongyirong", email = "" }
+    { name = "hongyirong" }
 ]
 dependencies = [
     "streamlit",
