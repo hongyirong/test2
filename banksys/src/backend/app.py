@@ -12,6 +12,9 @@ st.set_page_config(
     layout="wide"
 )
 
+# 端口配置
+PORT = 8503
+
 # 健康检查端点
 @st.experimental_memo
 def health_check():
