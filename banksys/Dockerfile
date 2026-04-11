@@ -8,6 +8,6 @@ RUN pip install --upgrade pip && pip install -e .
 
 COPY . .
 
-EXPOSE 8503
+EXPOSE 8808
 
-CMD ["streamlit", "run", "src/backend/app.py", "--server.port=8503", "--server.address=0.0.0.0"]
+CMD ["streamlit", "run", "src/backend/app.py", "--server.port=8808", "--server.address=0.0.0.0"]

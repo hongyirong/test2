@@ -45,7 +45,7 @@ banksys/
 
 3. 运行应用
    ```bash
-   streamlit run src/backend/app.py --server.port=8503 --server.address=0.0.0.0
+   streamlit run src/backend/app.py --server.port=8808 --server.address=0.0.0.0
    ```
 
 ### 使用Docker
@@ -57,14 +57,14 @@ banksys/
 
 2. 运行容器
    ```bash
-   docker run -p 8503:8503 banksys
+   docker run -p 8808:8808 banksys
    ```
 
 ## 访问地址
 
 应用运行后，可以通过以下地址访问：
-- 本地：http://localhost:8503
-- 健康检查：http://localhost:8503/health
+- 本地：http://localhost:8808
+- 健康检查：http://localhost:8808/health
 
 ## 功能说明
 
